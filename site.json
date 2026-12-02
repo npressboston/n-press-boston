@@ -2655,6 +2655,162 @@
       "id": "1tuu95",
       "slug": "page",
       "g": {}
+    },
+    {
+      "title": "page",
+      "blocks": [
+        {
+          "w": 12,
+          "h": 33,
+          "bg": "#ffffff",
+          "ly": [
+            {
+              "k": "grad",
+              "ang": 180,
+              "st": [
+                {
+                  "c": "#fff45c",
+                  "p": 0
+                },
+                {
+                  "c": "#df918c",
+                  "p": 100
+                }
+              ],
+              "kd": "radial"
+            }
+          ],
+          "id": "ks6h0y",
+          "type": "band",
+          "x": 0,
+          "y": 0,
+          "lk": true
+        },
+        {
+          "w": 6,
+          "h": 2,
+          "html": "What is Ñ press?<div><br></div>",
+          "id": "zefy1j",
+          "type": "text",
+          "sty": "body copy",
+          "x": 0,
+          "y": 2,
+          "fm": "fit",
+          "size": 60,
+          "font": "\"Andale Mono\", monospace"
+        },
+        {
+          "w": 3,
+          "h": 18,
+          "html": "Ñ Press is a community print studio that transforms zines, posters, pamphlets, and artist books into vessels of connection, activism, and education. Embracing the ephemeral nature of print, Ñ Press dissolves the barriers of public art, decentralizing it and folding it into the fabric of everyday life. Here, print is not just a medium but a dynamic, ever-moving force.&nbsp;",
+          "id": "i3ooxk",
+          "type": "text",
+          "sty": "body copy",
+          "x": 0,
+          "y": 4,
+          "font": "\"Andale Mono\", monospace"
+        },
+        {
+          "w": 3,
+          "h": 8,
+          "src": "photos/Projects/Postering_Session_2/chile-book-layout-final.png",
+          "id": "r9st8m",
+          "type": "image",
+          "x": 8,
+          "y": 1,
+          "rot": 21,
+          "z": 2
+        },
+        {
+          "w": 3,
+          "h": 6,
+          "sh": "ellipse",
+          "fill": "#e8382c",
+          "sw": 0,
+          "sc": "#111111",
+          "id": "1f8z85",
+          "type": "shape",
+          "x": 8,
+          "y": 1,
+          "rot": 15
+        },
+        {
+          "w": 3,
+          "h": 6,
+          "sh": "ellipse",
+          "fill": "#7affcd",
+          "sw": 0,
+          "sc": "#111111",
+          "id": "lqv2d2",
+          "type": "shape",
+          "x": 0,
+          "y": 23,
+          "rot": -26
+        },
+        {
+          "w": 2,
+          "h": 6,
+          "src": "photos/Projects/Postering_Session_2/chile-book-layout-final.png",
+          "id": "re8ptq",
+          "type": "image",
+          "x": 1,
+          "y": 23,
+          "rot": -33
+        },
+        {
+          "w": 4,
+          "h": 10,
+          "src": "photos/Projects/List_it_Workshop_with_Boston_Art_Review/©IaritzaMenjivar-9208.JPG",
+          "id": "hsns2b",
+          "type": "image",
+          "x": 4,
+          "y": 0
+        },
+        {
+          "w": 4,
+          "h": 10,
+          "src": "photos/Studios/Final_day/©IaritzaMenjivar-8570.JPG",
+          "id": "ogmuc4",
+          "type": "image",
+          "x": 4,
+          "y": 11
+        },
+        {
+          "w": 4,
+          "h": 10,
+          "src": "photos/Projects/Postering_Session_2/©IaritzaMenjivar-9183.JPG",
+          "id": "7gmbnp",
+          "type": "image",
+          "x": 4,
+          "y": 22
+        },
+        {
+          "w": 4,
+          "h": 3,
+          "html": "How can you join our mission?",
+          "id": "yvb6b3",
+          "type": "text",
+          "sty": "body copy",
+          "x": 8,
+          "y": 9,
+          "font": "\"Andale Mono\", monospace",
+          "size": 21
+        },
+        {
+          "w": 3,
+          "h": 17,
+          "html": "We offer open studio hours that can be found on our calendar and announced on our instagram. No sign up required, we offer art making materials but you are welcome to bring your own as well. We'll print your work on a risograph printer, and show you how to screen print.Bring your own garment to print on with one of our four graphics.&nbsp;",
+          "id": "s4alvn",
+          "type": "text",
+          "sty": "body copy",
+          "x": 8,
+          "y": 12,
+          "font": "\"Andale Mono\", monospace"
+        }
+      ],
+      "id": "awhpdf",
+      "slug": "page-2",
+      "g": {}
     }
   ],
   "styles": {
@@ -2680,11 +2836,12 @@
     }
   },
   "base": {},
-  "pub": "sf3l31v1",
+  "pub": "2z2wldu5",
   "out": [
     "demo-tables",
     "demo-shapes",
     "demo-type",
-    "page"
+    "page",
+    "page-2"
   ]
 }
