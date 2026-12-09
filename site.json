@@ -70,10 +70,10 @@
           "id": "hbhtm3",
           "type": "image",
           "src": "photos/Iz's_Stuff/screenshot-2026-11-12-at-19-04-36.png",
-          "w": 4,
+          "w": 2,
           "h": 10,
           "x": 1,
-          "y": 5,
+          "y": 4,
           "m": {
             "x": 0,
             "y": 6,
@@ -2717,7 +2717,7 @@
           "id": "r9st8m",
           "type": "image",
           "x": 8,
-          "y": 1,
+          "y": 0,
           "rot": 21,
           "z": 2
         },
@@ -2836,7 +2836,7 @@
     }
   },
   "base": {},
-  "pub": "2z2wldu5",
+  "pub": "fzgttmeg",
   "out": [
     "demo-tables",
     "demo-shapes",
